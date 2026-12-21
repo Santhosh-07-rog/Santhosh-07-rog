@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="Santhosh — AI/ML, LLM Systems &amp; Full-Stack Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d" />
+      <stop offset="55%" stop-color="#0d1526" />
+      <stop offset="100%" stop-color="#0a1220" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="88%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="topRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="75%" stop-color="#10b981" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="nameAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="wireGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.9" />
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#334155" opacity="0.45" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="289" rx="14" />
+    </clipPath>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes pulseRing {
+        0% { r: 4; opacity: 0.7; }
+        100% { r: 10; opacity: 0; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -28; }
+      }
+      .live-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+      .live-ring { animation: pulseRing 2.2s ease-out infinite; }
+      .cursor { animation: blinkCursor 1.15s step-end infinite; }
+      .flow-line { stroke-dasharray: 5 9; animation: dashFlow 1.8s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="880" height="290" fill="url(#bg)" />
+    <rect width="880" height="290" fill="url(#dotGrid)" />
+    <rect width="880" height="290" fill="url(#glowCyan)" />
+    <rect width="880" height="290" fill="url(#glowEmerald)" />
+    <rect x="0" y="0" width="880" height="2.5" fill="url(#topRail)" />
+    <!-- Subtle diagonal engineering contour -->
+    <path d="M510 0 L590 0 L470 290 L390 290 Z" fill="#1e293b" opacity="0.16" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="289" rx="14" fill="none" stroke="#1e2d45" stroke-width="1" />
+
+  <!-- Left column: Identity -->
+  <g>
+    <!-- Live status pill -->
+    <rect x="40" y="34" width="322" height="26" rx="13" fill="#0d1e2b" stroke="#1e4450" stroke-width="1" />
+    <circle cx="55" cy="47" r="4" fill="#10b981" opacity="0.3" class="live-ring" />
+    <circle cx="55" cy="47" r="3.2" fill="#10b981" class="live-dot" />
+    <text x="66" y="51" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6" fill="#a7f3d0">BUILDING IN PUBLIC</text>
+    <text x="206" y="51" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">·  @Santhosh-07-rog</text>
+
+    <!-- Display Name -->
+    <text x="40" y="122" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="#f1f5f9">Santhosh</text>
+    <rect x="284" y="109" width="11" height="11" rx="2.5" fill="url(#nameAccent)" class="cursor" />
+
+    <!-- Role subtitle -->
+    <text x="40" y="156" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.3" fill="#22d3ee">AI/ML  ·  LLM Systems  ·  Full-Stack Engineering</text>
+
+    <!-- Tagline -->
+    <text x="40" y="186" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#cbd5e1">Building reliable AI systems, evaluation harnesses,</text>
+    <text x="40" y="206" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#94a3b8">and fast full-stack apps designed to ship.</text>
+
+    <!-- Focus chips -->
+    <g><rect x="40.0" y="228.0" width="141.7" height="25" rx="6" fill="#0f1c2f" stroke="#1e3a52" stroke-width="1" /><text x="50.0" y="244.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#7dd3fc">01 / EVAL HARNESSES</text></g>
+  <g><rect x="189.7" y="228.0" width="109.7" height="25" rx="6" fill="#0f1c2f" stroke="#1f3548" stroke-width="1" /><text x="199.7" y="244.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#6ee7b7">02 / AI AGENTS</text></g>
+  <g><rect x="307.4" y="228.0" width="116.1" height="25" rx="6" fill="#111b30" stroke="#2a3556" stroke-width="1" /><text x="317.4" y="244.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#c7d2fe">03 / FULL-STACK</text></g>
+  </g>
+
+  <!-- Right column: Terminal + Evaluation Pipeline panel -->
+  <g transform="translate(500, 34)">
+    <rect width="340" height="222" rx="11" fill="#0a111f" stroke="#2b4263" stroke-width="1" />
+    <!-- Top bar -->
+    <path d="M11 0 H329 A11 11 0 0 1 340 11 V32 H0 V11 A11 11 0 0 1 11 0 Z" fill="#101a2c" />
+    <line x1="0" y1="32" x2="340" y2="32" stroke="#1e2d45" stroke-width="1" />
+    <circle cx="16" cy="16" r="4" fill="#334155" />
+    <circle cx="30" cy="16" r="4" fill="#334155" />
+    <circle cx="44" cy="16" r="4" fill="#334155" />
+    <text x="64" y="20" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94a3b8">evalgate · pipeline.yaml</text>
+    <rect x="278" y="8" width="48" height="16" rx="4" fill="#06281f" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.8" />
+    <text x="302" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600" fill="#10b981">LIVE</text>
+
+    <!-- Pipeline node diagram -->
+    <line x1="48" y1="74" x2="292" y2="74" stroke="url(#wireGrad)" stroke-width="1.5" opacity="0.55" />
+    <line x1="48" y1="74" x2="292" y2="74" stroke="#22d3ee" stroke-width="1.8" class="flow-line" opacity="0.85" />
+
+    <!-- Traveling signal pulse -->
+    <circle r="3.5" cy="74" fill="#22d3ee" filter="url(#softGlow)">
+      <animate attributeName="cx" values="48;292;48" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="fill" values="#22d3ee;#38bdf8;#10b981;#22d3ee" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Nodes -->
+    <g>
+      <rect x="18" y="57" width="60" height="34" rx="7" fill="#111d33" stroke="#2c4569" stroke-width="1" />
+      <circle cx="48" cy="49" r="2.2" fill="#64748b" />
+      <text x="48" y="77.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#cbd5e1">CORPUS</text>
+
+      <rect x="98" y="57" width="62" height="34" rx="7" fill="#102136" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="129" cy="49" r="2.2" fill="#22d3ee" />
+      <text x="129" y="77.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#a5f3fc">HYBRID</text>
+
+      <rect x="180" y="57" width="60" height="34" rx="7" fill="#111f38" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="210" cy="49" r="2.2" fill="#38bdf8" />
+      <text x="210" y="77.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#bae6fd">SCORE</text>
+
+      <rect x="260" y="57" width="62" height="34" rx="7" fill="#09261f" stroke="#10b981" stroke-opacity="0.65" stroke-width="1" />
+      <circle cx="291" cy="49" r="2.2" fill="#10b981" />
+      <text x="291" y="77.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#6ee7b7">GATE</text>
+    </g>
+
+    <line x1="18" y1="108" x2="322" y2="108" stroke="#1e2d45" stroke-width="1" />
+
+    <!-- Monospace terminal telemetry -->
+    <text x="18" y="130" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">$</text>
+    <text x="31" y="130" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#f1f5f9">evalgate gate --policy ci.yaml</text>
+
+    <text x="18" y="155" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#22d3ee">▸</text>
+    <text x="31" y="155" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#94a3b8">retriever</text>
+    <text x="118" y="155" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#cbd5e1">bm25 + tfidf (rrf)</text>
+    <text x="322" y="155" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#10b981">OK</text>
+
+    <text x="18" y="177" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#22d3ee">▸</text>
+    <text x="31" y="177" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#94a3b8">checks</text>
+    <text x="118" y="177" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#cbd5e1">citations + ground.</text>
+    <text x="322" y="177" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#10b981">PASS</text>
+
+    <text x="18" y="199" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#22d3ee">▸</text>
+    <text x="31" y="199" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#94a3b8">runtime</text>
+    <text x="118" y="199" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#cbd5e1">2 deps · py 3.11+</text>
+    <text x="322" y="199" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38bdf8">SHIP</text>
+  </g>
+</svg>

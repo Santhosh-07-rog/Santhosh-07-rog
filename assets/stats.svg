@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="224" viewBox="0 0 880 224" role="img" aria-label="Live GitHub telemetry for Santhosh-07-rog">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="42" y="92" width="354" height="12" rx="6" />
+    </clipPath>
+    <linearGradient id="statsTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15" />
+    </linearGradient>
+    <clipPath id="statsCardClip">
+      <rect x="0.5" y="0.5" width="879" height="223" rx="13" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#statsCardClip)">
+    <rect width="880" height="224" fill="#0d1424" />
+    <rect x="0" y="0" width="880" height="2" fill="url(#statsTop)" />
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="223" rx="13" fill="none" stroke="#1e2d45" stroke-width="1" />
+
+  <!-- Panel headers -->
+  <text x="42" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#f1f5f9">SOURCE CODE MIX</text>
+  <text x="396" y="34" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">Excl. .ipynb JSON · 1 notebook repo</text>
+
+  <line x1="42" y1="46" x2="396" y2="46" stroke="#1e2d45" stroke-width="0.9" />
+  <text x="42" y="76" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#94a3b8">Language share across owned public repositories</text>
+
+  <!-- Stacked bar -->
+  <rect x="42" y="92" width="354" height="12" rx="6" fill="#172236" />
+  <g clip-path="url(#barClip)">
+    <rect x="42.0" y="92" width="204.5" height="12" fill="#22d3ee" /><rect x="246.5" y="92" width="147.8" height="12" fill="#f59e0b" /><rect x="394.3" y="92" width="1.5" height="12" fill="#fb7185" /><rect x="395.6" y="92" width="1.5" height="12" fill="#a78bfa" />
+  </g>
+
+  <!-- Legend -->
+  <circle cx="46" cy="122.5" r="3.8" fill="#22d3ee" /><text x="57" y="126" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#cbd5e1">Python</text><text x="204" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#f1f5f9">57.8%</text><circle cx="234" cy="122.5" r="3.8" fill="#f59e0b" /><text x="245" y="126" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#cbd5e1">JavaScript</text><text x="392" y="126" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#f1f5f9">41.7%</text><circle cx="46" cy="146.5" r="3.8" fill="#fb7185" /><text x="57" y="150" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#cbd5e1">HTML</text><text x="204" y="150" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#f1f5f9">0.4%</text><circle cx="234" cy="146.5" r="3.8" fill="#a78bfa" /><text x="245" y="150" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#cbd5e1">CSS</text><text x="392" y="150" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#f1f5f9">0.1%</text>
+
+  <!-- KPI strip -->
+  <rect x="42" y="166" width="110" height="38" rx="7" fill="#0d1729" stroke="#1e2d45" stroke-width="0.9" /><text x="53" y="181" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#64748b">REPOS</text><text x="53" y="197" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#22d3ee">4</text><rect x="164" y="166" width="110" height="38" rx="7" fill="#0d1729" stroke="#1e2d45" stroke-width="0.9" /><text x="175" y="181" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#64748b">SINCE</text><text x="175" y="197" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#f1f5f9">Aug 2024</text><rect x="286" y="166" width="110" height="38" rx="7" fill="#0d1729" stroke="#1e2d45" stroke-width="0.9" /><text x="297" y="181" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.6" fill="#64748b">NOTEBOOKS</text><text x="297" y="197" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#f1f5f9">1</text>
+
+  <!-- Center divider -->
+  <line x1="420" y1="22" x2="420" y2="202" stroke="#1e2d45" stroke-width="1" />
+
+  <!-- Right panel: Recent public repos -->
+  <circle cx="450" cy="30.5" r="3.2" fill="#10b981" />
+  <text x="460" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#f1f5f9">RECENT PUBLIC ACTIVITY</text>
+  <text x="838" y="34" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#64748b">2026-12-21 UTC</text>
+  <line x1="444" y1="46" x2="850" y2="46" stroke="#1e2d45" stroke-width="0.9" />
+
+  <rect x="444" y="62" width="406" height="27" rx="6" fill="#0e192b" /><circle cx="458" cy="75.5" r="3.6" fill="#22d3ee" /><text x="470" y="79.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.3" font-weight="600" fill="#f1f5f9">evalgate</text><rect x="678.8" y="66.5" width="59.2" height="18" rx="4" fill="#06281f" stroke="#1a4538" stroke-width="0.8" /><text x="708.4" y="78.8" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#6ee7b7">FLAGSHIP</text><text x="838" y="79.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#64748b">2026-12-21</text><circle cx="458" cy="107.5" r="3.6" fill="#818cf8" /><text x="470" y="111.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.3" font-weight="600" fill="#f1f5f9">Churn-Prediction</text><rect x="678.8" y="98.5" width="59.2" height="18" rx="4" fill="#141a32" stroke="#2a3560" stroke-width="0.8" /><text x="708.4" y="110.8" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#c7d2fe">ML STUDY</text><text x="838" y="111.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#64748b">2026-03-28</text><rect x="444" y="126" width="406" height="27" rx="6" fill="#0e192b" /><circle cx="458" cy="139.5" r="3.6" fill="#f59e0b" /><text x="470" y="143.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.3" font-weight="600" fill="#f1f5f9">ai-assistant</text><rect x="690.6" y="130.5" width="47.4" height="18" rx="4" fill="#0f2136" stroke="#1e3d5c" stroke-width="0.8" /><text x="714.3" y="142.8" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.5" fill="#7dd3fc">AI APP</text><text x="838" y="143.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#64748b">2026-03-17</text><circle cx="458" cy="171.5" r="3.6" fill="#f59e0b" /><text x="470" y="175.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.3" font-weight="600" fill="#f1f5f9">sanjay</text><text x="838" y="175.5" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#64748b">2025-10-14</text>
+
+  <text x="838" y="203" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.4" fill="#64748b">Synced via GitHub Actions · public owner repos</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="224" viewBox="0 0 432 224" role="img" aria-label="ai-assistant — Full-stack real-time AI assistant">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1526" />
+      <stop offset="100%" stop-color="#0d1424" />
+    </linearGradient>
+    <linearGradient id="aiTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25" />
+    </linearGradient>
+    <clipPath id="aiClip">
+      <rect x="0.5" y="0.5" width="431" height="223" rx="13" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#aiClip)">
+    <rect width="432" height="224" fill="url(#aiBg)" />
+    <rect x="0" y="0" width="432" height="3" fill="url(#aiTop)" />
+  </g>
+  <rect x="0.5" y="0.5" width="431" height="223" rx="13" fill="none" stroke="#1e2d45" stroke-width="1" />
+
+  <text x="26" y="34" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#22d3ee">FULL-STACK AI  ·  AGENT</text>
+  <text x="406" y="34" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748b">↗</text>
+
+  <text x="26" y="66" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.4" fill="#f1f5f9">ai-assistant</text>
+
+  <text x="26" y="92" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#cbd5e1">Real-time AI assistant with live Tavily web search,</text>
+  <text x="26" y="110" font-family="-apple-system, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#94a3b8">LangChain tool calling, Groq &amp; buffered memory.</text>
+
+  <!-- Mini flow bar -->
+  <g transform="translate(26, 126)">
+    <rect width="380" height="36" rx="8" fill="#09101d" stroke="#1e2d45" stroke-width="0.9" />
+    <text x="58" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#10b981">React 19</text>
+    <text x="114" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748b">→</text>
+    <text x="182" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#38bdf8">FastAPI / SSE</text>
+    <text x="250" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748b">→</text>
+    <text x="317" y="22" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#22d3ee">Groq + Tavily</text>
+  </g>
+
+  <g><rect x="26.0" y="176.0" width="58.7" height="23" rx="6" fill="#0f2136" stroke="#1f3c5c" stroke-width="1" /><text x="34.0" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#7dd3fc">FastAPI</text></g>
+  <g><rect x="90.7" y="176.0" width="70.9" height="23" rx="6" fill="#111b2e" stroke="#24354f" stroke-width="1" /><text x="98.7" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#cbd5e1">LangChain</text></g>
+  <g><rect x="167.6" y="176.0" width="40.4" height="23" rx="6" fill="#111b2e" stroke="#24354f" stroke-width="1" /><text x="175.6" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#cbd5e1">Groq</text></g>
+  <g><rect x="214.0" y="176.0" width="46.5" height="23" rx="6" fill="#0c221d" stroke="#1a4538" stroke-width="1" /><text x="222.0" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#6ee7b7">React</text></g>
+  <g><rect x="266.5" y="176.0" width="40.4" height="23" rx="6" fill="#161a31" stroke="#2c3461" stroke-width="1" /><text x="274.5" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" fill="#c7d2fe">Vite</text></g>
+</svg>
